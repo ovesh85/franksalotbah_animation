@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Frank's A Lot | Best Tex-Mex Restaurant in Manama, Bahrain</title>
+<meta name="description" content="Bahrain's original Tex-Mex since 2007. Handcrafted tacos, burritos, burgers and more, made fresh to order at Mannai Plaza, Juffair. Delivery island-wide.">
+<meta name="theme-color" content="#0b0806">
+<meta property="og:title" content="Frank's A Lot | Bahrain's Original Tex-Mex">
+<meta property="og:description" content="Bold flavors. Made the Frank's way. Serving Bahrain since 2007.">
+<meta property="og:image" content="assets/img/og-image.jpg">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&family=El+Messiri:wght@500;600;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="is-loading" data-seq-d="247" data-seq-m="247">
+
+<!-- ============ PRELOADER ============ -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__sun">
+    <svg class="loader__rays" viewBox="0 0 200 200"><g id="rays"></g></svg>
+    <img src="assets/img/logo-512.png" alt="" class="loader__logo">
+  </div>
+  <div class="loader__count"><span id="loadNum">0</span><small>%</small></div>
+  <p class="loader__line" data-i18n="loader">Firing up the griddle</p>
+</div>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" id="cursor" aria-hidden="true"><span class="cursor__label" id="cursorLabel"></span></div>
+
+<!-- ============ HEADER ============ -->
+<header class="hdr" id="hdr">
+  <a href="https://franksalotbah.com/" class="hdr__logo" aria-label="Frank's A Lot home">
+    <img src="assets/img/logo.png" alt="Frank's A Lot Tex Mex Restaurant" width="56" height="56">
+  </a>
+  <nav class="hdr__nav" aria-label="Main">
+    <a href="https://franksalotbah.com/" class="is-active" data-i18n="nav_home">Home</a>
+    <a href="https://franksalotbah.com/about/" data-i18n="nav_about">About</a>
+    <div class="hdr__drop">
+      <a href="https://franksalotbah.com/menu/" data-i18n="nav_menu">Menu</a>
+      <div class="hdr__dropmenu">
+        <a href="https://franksalotbah.com/menu/" data-i18n="nav_menu_cat">Delivery Menu by Category</a>
+        <a href="https://franksalotbah.com/full-menu/" data-i18n="nav_menu_full">Full Delivery Menu</a>
+        <a href="https://franksalotbah.com/dine-in-menu/" data-i18n="nav_menu_dine">Dine-In Menu</a>
+      </div>
+    </div>
+    <a href="https://franksalotbah.com/gallery/" data-i18n="nav_gallery">Gallery</a>
+    <a href="https://franksalotbah.com/delivery-zones/" data-i18n="nav_zones">Delivery Zones</a>
+    <a href="https://franksalotbah.com/faq/" data-i18n="nav_faq">FAQ</a>
+    <a href="https://franksalotbah.com/contact/" data-i18n="nav_contact">Contact</a>
+  </nav>
+  <div class="hdr__right">
+    <button class="lang" id="langBtn" type="button" aria-label="Switch language">
+      <span class="lang__opt" data-l="en">EN</span><span class="lang__opt" data-l="ar">ع</span><i class="lang__pill"></i>
+    </button>
+    <a href="https://franksalotbah.com/cart/" class="hdr__cart" aria-label="Cart">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 7h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 7Z"/><path d="M9 7V6a3 3 0 0 1 6 0v1"/></svg>
+    </a>
+    <a href="https://franksalotbah.com/menu/" class="btn btn--fire magnetic hdr__cta"><span data-i18n="order_now">Order Now</span></a>
+    <button class="burger" id="burger" aria-label="Menu"><i></i><i></i></button>
+  </div>
+</header>
+
+<div class="mnav" id="mnav">
+  <nav>
+    <a href="https://franksalotbah.com/" data-i18n="nav_home">Home</a>
+    <a href="https://franksalotbah.com/about/" data-i18n="nav_about">About</a>
+    <a href="https://franksalotbah.com/menu/" data-i18n="nav_menu">Menu</a>
+    <a href="https://franksalotbah.com/gallery/" data-i18n="nav_gallery">Gallery</a>
+    <a href="https://franksalotbah.com/delivery-zones/" data-i18n="nav_zones">Delivery Zones</a>
+    <a href="https://franksalotbah.com/faq/" data-i18n="nav_faq">FAQ</a>
+    <a href="https://franksalotbah.com/contact/" data-i18n="nav_contact">Contact</a>
+  </nav>
+  <a href="tel:+97317811970" class="mnav__tel">+973 1781 1970</a>
+</div>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+  <div class="hero__media">
+    <video class="hero__video" id="heroVideo" muted playsinline loop autoplay preload="auto" poster="assets/img/hero-poster.webp">
+      <source src="assets/video/hero.mp4" type="video/mp4">
+    </video>
+    <div class="hero__shade"></div>
+    <canvas class="hero__embers" id="embers"></canvas>
+    <div class="hero__glow" id="heroGlow"></div>
+  </div>
+
+  <div class="hero__inner wrap">
+    <p class="eyebrow hero__eyebrow"><span class="dot"></span><span data-i18n="since">Serving Bahrain Since 2007</span></p>
+    <h1 class="hero__title">
+      <span class="line"><span class="split" data-i18n="hero_l1">Bold flavors.</span></span>
+      <span class="line line--serif"><em class="split" data-i18n="hero_l2">Made the Frank's way.</em></span>
+    </h1>
+    <p class="hero__sub reveal-up"><strong data-i18n="hero_orig">Bahrain's Original Tex-Mex.</strong> <span data-i18n="hero_sub">Handcrafted Tex-Mex, made fresh to order.</span></p>
+    <div class="hero__ctas reveal-up">
+      <a href="https://franksalotbah.com/menu/" class="btn btn--fire magnetic"><span data-i18n="order_online">Order Online</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="https://franksalotbah.com/full-menu/" class="btn btn--ghost magnetic"><span data-i18n="explore_menu">Explore Menu</span></a>
+    </div>
+    <ul class="hero__chips reveal-up">
+      <li><svg viewBox="0 0 24 24"><path d="M12 3c3 4 6 6 6 10a6 6 0 0 1-12 0c0-2 1-4 2-5 0 2 1 3 2 3 0-3 0-5 2-8Z"/></svg><span data-i18n="chip_fresh">Fresh Ingredients</span></li>
+      <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg><span data-i18n="chip_order">Made To Order</span></li>
+      <li><svg viewBox="0 0 24 24"><path d="m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7L12 3Z"/></svg><span>4.1 <span data-i18n="chip_google">Google rating</span></span></li>
+    </ul>
+  </div>
+
+  <a href="#making" class="hero__stamp" aria-label="Scroll to see how it's made">
+    <svg viewBox="0 0 200 200" class="stamp__ring"><defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+      <text textLength="486" lengthAdjust="spacing"><textPath href="#circ" id="stampText">SCROLL DOWN • WATCH IT MADE • </textPath></text></svg>
+    <span class="stamp__core"><svg viewBox="0 0 24 24"><path d="M12 4v16M6 14l6 6 6-6"/></svg></span>
+  </a>
+
+  <div class="hero__deal">
+    <b>25%</b><span data-i18n="deal">off — already applied</span>
+  </div>
+</section>
+
+<!-- ============ STATEMENT ============ -->
+<section class="statement wrap">
+  <p class="statement__kicker eyebrow" data-i18n="st_kick">Since 2007 · Juffair, Manama</p>
+  <p class="statement__text" id="statement" data-i18n="st_text">From two little kiosks to Bahrain's favourite Tex-Mex table — every taco, burrito and burger is still made by hand, fresh to order, the Frank's way.</p>
+</section>
+
+<!-- ============ THE MAKING (scroll film) ============ -->
+<section class="making" id="making" data-vh="620">
+  <div class="making__sticky">
+    <canvas class="making__canvas" id="makingCanvas"></canvas>
+    <div class="making__shade"></div>
+
+    <div class="making__head">
+      <p class="eyebrow"><span class="dot"></span><span data-i18n="mk_eyebrow">The Making Of · Chef's Pick</span></p>
+      <h2 class="making__title"><span data-i18n="mk_title">Birria Tacos</span> <em data-i18n="mk_title2">Supreme</em></h2>
+    </div>
+
+    <div class="making__chapters" id="chapters">
+      <article class="chap" data-from="0">
+        <span class="chap__no">01</span>
+        <h3 data-i18n="c1_t">The Birria</h3>
+        <p data-i18n="c1_p">Beef braised low &amp; slow in a deep-red chili consommé with guajillo, garlic and warm spices — until it pulls apart with a fork.</p>
+        <span class="chap__tag" data-i18n="c1_tag">Low &amp; slow</span>
+      </article>
+      <article class="chap" data-from="0.2">
+        <span class="chap__no">02</span>
+        <h3 data-i18n="c2_t">The Dip</h3>
+        <p data-i18n="c2_p">Corn tortillas take a bath in that consommé, then hit the hot iron. Listen to that sizzle.</p>
+        <span class="chap__tag" data-i18n="c2_tag">Red &amp; glossy</span>
+      </article>
+      <article class="chap" data-from="0.4">
+        <span class="chap__no">03</span>
+        <h3 data-i18n="c3_t">The Fill</h3>
+        <p data-i18n="c3_p">Melting American cheese, a generous pile of shredded birria beef, onion and fresh cilantro.</p>
+        <span class="chap__tag" data-i18n="c3_tag">Loaded</span>
+      </article>
+      <article class="chap" data-from="0.6">
+        <span class="chap__no">04</span>
+        <h3 data-i18n="c4_t">The Crisp</h3>
+        <p data-i18n="c4_p">Folded and pressed until the shells crackle and the cheese turns into a golden, lacy crust.</p>
+        <span class="chap__tag" data-i18n="c4_tag">Crunch</span>
+      </article>
+      <article class="chap" data-from="0.8">
+        <span class="chap__no">05</span>
+        <h3 data-i18n="c5_t">The Plate</h3>
+        <p data-i18n="c5_p">Three melted tacos with a cup of rich beef broth, onions, cilantro and lime. Dip. Bite. Repeat.</p>
+        <a href="https://franksalotbah.com/product-category/franks-tacos/" class="btn btn--fire magnetic chap__cta"><span data-i18n="c5_cta">Order Birria Tacos</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+    </div>
+
+    <div class="making__meter" aria-hidden="true">
+      <span class="meter__label" data-i18n="heat">Heat</span>
+      <div class="meter__bar"><i id="heatBar"></i></div>
+      <span class="meter__val"><b id="heatVal">0</b>°C</span>
+    </div>
+
+    <ol class="making__rail" id="rail">
+      <li data-i18n="r1">Birria</li><li data-i18n="r2">Dip</li><li data-i18n="r3">Fill</li><li data-i18n="r4">Crisp</li><li data-i18n="r5">Plate</li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ SIGNATURE FAVORITES ============ -->
+<section class="favs" id="favs">
+  <div class="favs__pin">
+    <div class="favs__head wrap">
+      <div>
+        <p class="eyebrow"><span class="dot"></span><span data-i18n="fav_eyebrow">Signature Favorites</span></p>
+        <h2 class="h2"><span data-i18n="fav_t1">Bold Flavors.</span><br><em data-i18n="fav_t2">Handmade Goodness.</em></h2>
+      </div>
+      <a href="https://franksalotbah.com/full-menu/" class="btn btn--ghost magnetic"><span data-i18n="see_menu">See Full Menu</span></a>
+    </div>
+    <div class="favs__track" id="favTrack">
+      <a class="fcard" href="https://franksalotbah.com/product-category/franks-tacos/" data-cursor="Taste">
+        <div class="fcard__img"><img src="assets/img/cat-tacos.webp" alt="Frank's Tacos" loading="lazy"></div>
+        <div class="fcard__body"><span class="fcard__no">01</span><h3 data-i18n="cat_tacos">Frank's Tacos</h3><span class="fcard__go" aria-hidden="true">↗</span></div>
+      </a>
+      <a class="fcard" href="https://franksalotbah.com/product-category/corn-dogs/" data-cursor="Taste">
+        <div class="fcard__img"><img src="assets/img/cat-corndogs.webp" alt="Corn Dogs" loading="lazy"></div>
+        <div class="fcard__body"><span class="fcard__no">02</span><h3 data-i18n="cat_corn">Corn Dogs</h3><span class="fcard__go" aria-hidden="true">↗</span></div>
+      </a>
+      <a class="fcard" href="https://franksalotbah.com/product-category/appetizers/" data-cursor="Taste">
+        <div class="fcard__img"><img src="assets/img/cat-appetizers.webp" alt="Appetizers" loading="lazy"></div>
+        <div class="fcard__body"><span class="fcard__no">03</span><h3 data-i18n="cat_app">Appetizers</h3><span class="fcard__go" aria-hidden="true">↗</span></div>
+      </a>
+      <a class="fcard" href="https://franksalotbah.com/product-category/franks-burritos/" data-cursor="Taste">
+        <div class="fcard__img"><img src="assets/img/cat-burritos.webp" alt="Frank's Burritos" loading="lazy"></div>
+        <div class="fcard__body"><span class="fcard__no">04</span><h3 data-i18n="cat_burr">Frank's Burritos</h3><span class="fcard__go" aria-hidden="true">↗</span></div>
+      </a>
+      <a class="fcard" href="https://franksalotbah.com/product-category/homemade-burgers/" data-cursor="Taste">
+        <div class="fcard__img"><img src="assets/img/cat-burgers.webp" alt="Homemade Burgers" loading="lazy"></div>
+        <div class="fcard__body"><span class="fcard__no">05</span><h3 data-i18n="cat_burg">Homemade Burgers</h3><span class="fcard__go" aria-hidden="true">↗</span></div>
+      </a>
+      <a class="fcard" href="https://franksalotbah.com/product-category/salads/" data-cursor="Taste">
+        <div class="fcard__img"><img src="assets/img/cat-salads.webp" alt="Salads" loading="lazy"></div>
+        <div class="fcard__body"><span class="fcard__no">06</span><h3 data-i18n="cat_sal">Salads</h3><span class="fcard__go" aria-hidden="true">↗</span></div>
+      </a>
+      <a class="fcard fcard--more" href="https://franksalotbah.com/full-menu/">
+        <span class="fcard__morebig" data-i18n="more_big">Hungry for more?</span>
+        <span class="btn btn--fire"><span data-i18n="see_menu">See Full Menu</span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ JOURNEY ============ -->
+<section class="journey" id="journey">
+  <div class="wrap">
+    <div class="journey__head">
+      <p class="eyebrow"><span class="dot"></span><span data-i18n="j_eyebrow">Our Journey</span></p>
+      <h2 class="h2"><span data-i18n="j_t1">Since 2007,</span> <em data-i18n="j_t2">still Frank's A Lot.</em></h2>
+    </div>
+    <div class="tl" id="tl">
+      <svg class="tl__path" viewBox="0 0 100 1000" preserveAspectRatio="none" aria-hidden="true"><path id="tlPath" d="M50 0 C 90 120, 10 220, 50 330 S 90 540, 50 660 S 10 880, 50 1000"/></svg>
+      <div class="tl__chili" id="tlChili" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M40 14c4-6 10-6 12-4-4 0-7 2-8 6" fill="none" stroke="#2fa65a" stroke-width="4" stroke-linecap="round"/><path d="M44 18c6 4 6 14 0 22-8 11-22 18-34 16 10-4 18-12 22-22 3-8 5-15 12-16Z" fill="#e3342a"/><path d="M40 24c2 4 0 10-4 14" fill="none" stroke="#ff8a5c" stroke-width="3" stroke-linecap="round" opacity=".7"/></svg></div>
+      <div class="tl__item">
+        <div class="tl__year" data-year="2007">2007</div>
+        <div class="tl__card"><img src="assets/img/ic-2007.png" alt=""><p data-i18n="j_2007">Our story begins with kiosks in Seef Mall and Bahrain Mall, and a big dream.</p></div>
+      </div>
+      <div class="tl__item">
+        <div class="tl__year" data-year="2010">2010</div>
+        <div class="tl__card"><img src="assets/img/ic-2010.png" alt=""><p data-i18n="j_2010">Became a local favorite for bold Tex-Mex flavors — fajitas, tacos, nachos, steaks, burritos and more.</p></div>
+      </div>
+      <div class="tl__item">
+        <div class="tl__year" data-year="2014">2014</div>
+        <div class="tl__card"><img src="assets/img/ic-2014.png" alt=""><p data-i18n="j_2014">Expanded our menu and brought more people to the table — with delivery island-wide.</p></div>
+      </div>
+      <div class="tl__item">
+        <div class="tl__year" data-year="2018">2018</div>
+        <div class="tl__card"><img src="assets/img/ic-2018.png" alt=""><p data-i18n="j_2018">Upgraded our space and raised our standards — new menus and chef's specials.</p></div>
+      </div>
+      <div class="tl__item">
+        <div class="tl__year" data-year="2024">2024<sup>+</sup></div>
+        <div class="tl__card"><img src="assets/img/ic-2024.png" alt=""><p data-i18n="j_2024">Still passionate, still evolving, still Frank's A Lot. Taco Tuesday still going strong.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RATING ============ -->
+<section class="rating wrap" id="reviews">
+  <div class="rating__card">
+    <p class="eyebrow"><span class="dot"></span><span data-i18n="r_eyebrow">What They Say</span></p>
+    <h2 class="h2" data-i18n="r_title">Voices from Across Bahrain</h2>
+    <div class="rating__score">
+      <span class="rating__num" id="rateNum">0.0</span>
+      <div class="rating__stars" aria-label="4.1 out of 5"><div class="stars"><i style="--f:1"></i><i style="--f:1"></i><i style="--f:1"></i><i style="--f:1"></i><i style="--f:.1"></i></div>
+        <p data-i18n="r_sub">Rated by 300+ customers on Google</p></div>
+    </div>
+    <a href="https://maps.google.com/?cid=2617789087853983992" target="_blank" rel="noopener" class="btn btn--ghost magnetic"><span data-i18n="r_cta">Read our Google reviews</span></a>
+  </div>
+  <div class="rating__plate" aria-hidden="true"><img src="assets/img/cat-tacos.webp" alt=""></div>
+</section>
+
+<!-- ============ HOW TO ORDER ============ -->
+<section class="steps wrap" id="how">
+  <div class="steps__head">
+    <p class="eyebrow"><span class="dot"></span><span data-i18n="s_eyebrow">Simple Steps</span></p>
+    <h2 class="h2"><span data-i18n="s_t1">How to</span> <em data-i18n="s_t2">Order</em></h2>
+    <p class="muted" data-i18n="s_sub">Your favorite Tex-Mex, just a few clicks away</p>
+  </div>
+  <div class="steps__grid">
+    <div class="step"><span class="step__no">01</span><svg viewBox="0 0 48 48"><rect x="9" y="6" width="30" height="36" rx="4"/><path d="M16 16h16M16 23h16M16 30h10"/></svg><h3 data-i18n="s1_t">Browse Menu</h3><p data-i18n="s1_p">Explore our full menu of burritos, tacos, burgers, and more online.</p></div>
+    <div class="step"><span class="step__no">02</span><svg viewBox="0 0 48 48"><path d="M8 14h32l-3 22a4 4 0 0 1-4 3H15a4 4 0 0 1-4-3L8 14Z"/><path d="M17 14v-2a7 7 0 0 1 14 0v2"/></svg><h3 data-i18n="s2_t">Add to Cart</h3><p data-i18n="s2_p">Select your favorites, customize your order, and add them to your cart.</p></div>
+    <div class="step"><span class="step__no">03</span><svg viewBox="0 0 48 48"><path d="M24 43s13-12 13-23a13 13 0 0 0-26 0c0 11 13 23 13 23Z"/><circle cx="24" cy="20" r="5"/></svg><h3 data-i18n="s3_t">Enter Address</h3><p data-i18n="s3_p">Type your delivery address — we deliver to all zones across Bahrain.</p></div>
+    <div class="step"><span class="step__no">04</span><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="M16 27c2 4 5 6 8 6s6-2 8-6M18 19h.01M30 19h.01"/></svg><h3 data-i18n="s4_t">Enjoy!</h3><p data-i18n="s4_p">Sit back and relax. We'll deliver hot, fresh food straight to your door.</p></div>
+  </div>
+</section>
+
+<!-- ============ DELIVERY CTA ============ -->
+<section class="deliver" id="deliver">
+  <div class="deliver__bg"><img src="assets/img/bg-feast.webp" alt="" loading="lazy"></div>
+  <div class="deliver__inner wrap">
+    <p class="eyebrow"><span class="dot"></span><span data-i18n="d_eyebrow">Fast &amp; Fresh</span></p>
+    <h2 class="deliver__title"><span data-i18n="d_t1">Hungry?</span><br><em data-i18n="d_t2">We Deliver!</em></h2>
+    <p class="deliver__sub" data-i18n="d_sub">From Manama to Riffa, Juffair to Hamala — we've got you covered.</p>
+    <div class="deliver__stats">
+      <div><b data-count="30" data-to="60">30–60</b><span data-i18n="d_time">Min delivery</span></div>
+      <div><b>4</b><span data-i18n="d_gov">Governorates covered</span></div>
+      <div><b>BHD 0.60</b><span data-i18n="d_fee">Delivery from</span></div>
+    </div>
+    <div class="hero__ctas">
+      <a href="https://franksalotbah.com/menu/" class="btn btn--fire magnetic"><span data-i18n="order_now">Order Now</span></a>
+      <a href="https://franksalotbah.com/delivery-zones/" class="btn btn--ghost magnetic"><span data-i18n="d_zones">Check Delivery Zones</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact wrap" id="contact">
+  <div class="contact__head">
+    <p class="eyebrow"><span class="dot"></span><span data-i18n="ct_eyebrow">Contact Us</span></p>
+    <h2 class="h2"><span data-i18n="ct_t1">We'd love to</span> <em data-i18n="ct_t2">hear from you!</em></h2>
+  </div>
+  <div class="contact__grid">
+    <a class="ccard" href="tel:+97317811970"><span class="ccard__k" data-i18n="phone">Phone</span><b dir="ltr">+973 1781 1970</b><b dir="ltr">+973 3945 2142</b></a>
+    <a class="ccard" href="https://wa.me/97339452142" target="_blank" rel="noopener"><span class="ccard__k">WhatsApp</span><b dir="ltr">+973 3945 2142</b><span class="ccard__go">↗</span></a>
+    <a class="ccard" href="mailto:info@franksalotbah.com"><span class="ccard__k" data-i18n="email">Email</span><b>info@franksalotbah.com</b></a>
+    <div class="ccard"><span class="ccard__k" data-i18n="hours">Hours</span><b data-i18n="hours_v">Open daily, 11 AM – 2 AM</b></div>
+    <a class="ccard ccard--wide" href="https://maps.google.com/?cid=2617789087853983992" target="_blank" rel="noopener"><span class="ccard__k" data-i18n="visit">Visit Us</span><b data-i18n="addr">Mannai Plaza, Juffair, Manama, Bahrain</b><span class="ccard__sub" data-i18n="directions">Tap for directions</span><span class="ccard__go">↗</span></a>
+    <div class="ccard ccard--social"><span class="ccard__k" data-i18n="follow">Follow Us</span>
+      <div class="socials">
+        <a href="https://www.instagram.com/franksalotbh" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a>
+        <a href="https://www.facebook.com/178079892231299/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v7h4v-7h3l1-4h-4V8Z"/></svg></a>
+        <a href="https://wa.me/97339452142" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7L4 20Z"/><path d="M9 9c0 3 3 6 6 6l1-1.5-2-1-1 .8c-1-.5-2-1.5-2.4-2.4l.8-1-1-2L9 9Z"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="ftr">
+  <div class="wrap ftr__top">
+    <div class="ftr__brand">
+      <img src="assets/img/logo.png" alt="Frank's A Lot" width="96" height="96">
+      <p><span data-i18n="ft_tag1">Bold flavors. Good vibes.</span><br><em data-i18n="ft_tag2">Made to crave.</em></p>
+    </div>
+    <div class="ftr__col">
+      <h4 data-i18n="ft_links">Quick Links</h4>
+      <a href="https://franksalotbah.com/" data-i18n="nav_home">Home</a>
+      <a href="https://franksalotbah.com/menu/" data-i18n="nav_menu">Menu</a>
+      <a href="https://franksalotbah.com/full-menu/" data-i18n="ft_full">Full Menu</a>
+      <a href="https://franksalotbah.com/delivery-zones/" data-i18n="nav_zones">Delivery Zones</a>
+      <a href="https://franksalotbah.com/gallery/" data-i18n="nav_gallery">Gallery</a>
+    </div>
+    <div class="ftr__col">
+      <h4 data-i18n="ft_more">More</h4>
+      <a href="https://franksalotbah.com/about/" data-i18n="ft_about">About Us</a>
+      <a href="https://franksalotbah.com/customer-reviews/" data-i18n="ft_reviews">Reviews</a>
+      <a href="https://franksalotbah.com/faq/" data-i18n="nav_faq">FAQ</a>
+      <a href="https://franksalotbah.com/contact/" data-i18n="nav_contact">Contact</a>
+    </div>
+    <div class="ftr__col">
+      <h4 data-i18n="ft_hours">Open Hours</h4>
+      <p><span data-i18n="ft_daily">Daily</span> · <span dir="ltr" data-i18n="ft_time">11 AM – 2 AM</span></p>
+      <p data-i18n="ft_addr">Mannai Plaza, Juffair, Manama</p>
+      <p dir="ltr">+973 1781 1970</p>
+    </div>
+  </div>
+  <div class="ftr__word" aria-hidden="true">FRANK'S A LOT</div>
+  <div class="wrap ftr__bot">
+    <p data-i18n="copy">© 2026 Frank's A Lot. All rights reserved.</p>
+    <nav><a href="https://franksalotbah.com/privacy-policy/" data-i18n="privacy">Privacy Policy</a><a href="https://franksalotbah.com/refund_returns/" data-i18n="refund">Refund Policy</a><a href="https://franksalotbah.com/terms-and-conditions/" data-i18n="terms">Terms</a></nav>
+    <a href="#top" class="totop" data-i18n="totop">Back to top ↑</a>
+  </div>
+</footer>
+
+<a href="https://wa.me/97339452142" class="wa-float magnetic" target="_blank" rel="noopener" aria-label="WhatsApp us"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7L4 20Z"/><path d="M9 9c0 3 3 6 6 6l1-1.5-2-1-1 .8c-1-.5-2-1.5-2.4-2.4l.8-1-1-2L9 9Z"/></svg></a>
+
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/vendor/lenis.min.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
