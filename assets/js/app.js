@@ -33,7 +33,7 @@
   }
   const scrollToY = (y) => lenis ? lenis.scrollTo(y, { duration: 1.4 }) : scrollTo({ top: y, behavior: 'smooth' });
   $$('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
-    const id = a.getAttribute('href'); if (id.length < 2) { e.preventDefault(); scrollToY(0); return; }
+    const id = a.getAttribute('href'); if (id.length < 2) { e.preventDefault(); return; }
     const t = $(id); if (!t) return; e.preventDefault();
     scrollToY(t.getBoundingClientRect().top + scrollY - 20);
   }));
@@ -81,21 +81,6 @@
     el.innerHTML = words.map(w => `<span class="w${hot.test(w) ? ' hotw' : ''}">${w}</span>`).join(' ');
     statementWords = $$('.w', el);
   }
-
-  /* ---------- Preloader ---------- */
-  const rays = $('#rays');
-  for (let i = 0; i < 24; i++) {
-    const r = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
-    r.setAttribute('x', 98); r.setAttribute('y', 2); r.setAttribute('width', 4);
-    r.setAttribute('height', i % 2 ? 14 : 22); r.setAttribute('rx', 2);
-    r.setAttribute('transform', `rotate(${i * 15} 100 100)`);
-    r.style.opacity = i % 2 ? .45 : .9;
-    rays.appendChild(r);
-  }
-  const loadNum = $('#loadNum');
-  let shown = 0, target = 0;
-  const loadTick = () => { shown += (target - shown) * 0.12; loadNum.textContent = Math.round(shown); };
-  gsap.ticker.add(loadTick);
 
   /* ---------- Cursor + magnetic ---------- */
   const cursor = $('#cursor'), cursorLabel = $('#cursorLabel');
@@ -177,7 +162,7 @@
 
   function heroIntro() {
     const tl = gsap.timeline({ defaults: { ease: 'expo.out' } });
-    tl.from('.hero__video', { scale: 1.3, duration: 2.4, ease: 'power2.out' }, 0)
+    tl.from('.hero__video', { scale: 1.18, duration: 6, ease: 'power1.out' }, 0)
       .from('.hero__eyebrow', { y: 20, opacity: 0, duration: 1 }, .2)
       .from('.hero__title .ch', { yPercent: 110, rotate: 6, opacity: 0, duration: 1.2, stagger: .025 }, .25)
       .to('.hero .reveal-up', { y: 0, opacity: 1, duration: 1.1, stagger: .12 }, .7)
@@ -186,7 +171,7 @@
       .from('.hero__deal', { scale: 0, rotate: 40, duration: 1.1, ease: 'back.out(2)' }, 1.1);
     // scroll parallax
     gsap.to('.hero__inner', { yPercent: -25, opacity: 0, ease: 'none', scrollTrigger: { trigger: '#hero', start: 'top top', end: 'bottom top', scrub: true } });
-    gsap.to('.hero__video', { scale: 1.25, yPercent: 8, ease: 'none', scrollTrigger: { trigger: '#hero', start: 'top top', end: 'bottom top', scrub: true } });
+    gsap.to('.hero__video', { scale: 1.1, yPercent: 5, ease: 'none', scrollTrigger: { trigger: '#hero', start: 'top top', end: 'bottom top', scrub: 1.5 } });
     // wobble deal sticker on scroll velocity
     ScrollTrigger.create({ trigger: '#hero', start: 'top top', end: 'bottom top', onUpdate: s => gsap.to('.hero__deal', { rotate: -12 + s.getVelocity() / 120, duration: .5 }) });
   }
@@ -381,28 +366,13 @@
     gsap.from('.ftr__brand img', { rotate: -360, scale: .4, duration: 1.6, ease: 'expo.out', scrollTrigger: { trigger: '.ftr', start: 'top 85%' } });
   }
 
-  /* ---------- Boot ---------- */
+  /* ---------- Boot (no preloader) ---------- */
   applyLang(lang, false);
   making.start();
-  const fontReady = document.fonts ? document.fonts.ready : Promise.resolve();
-  const minTime = new Promise(r => setTimeout(r, 1400));
-  const prog = setInterval(() => { target = Math.min(target + Math.random() * 9, 92); }, 120);
-  Promise.all([making.firstPromise, fontReady, minTime]).then(() => {
-    clearInterval(prog); target = 100;
-    setTimeout(() => {
-      gsap.ticker.remove(loadTick); loadNum.textContent = 100;
-      const tl = gsap.timeline();
-      tl.to('.loader__count, .loader__line', { y: -30, opacity: 0, duration: .5, ease: 'power2.in' })
-        .to('.loader__sun', { scale: 14, opacity: 0, duration: 1.1, ease: 'expo.in' }, '-=.2')
-        .to('#loader', { clipPath: 'circle(0% at 50% 50%)', duration: .9, ease: 'expo.inOut' }, '-=.45')
-        .add(() => {
-          $('#loader').remove(); document.body.classList.remove('is-loading');
-          lenis && lenis.start();
-          heroIntro();
-        }, '-=.5');
-      making.init(); buildFavs(); buildJourney(); buildReveals();
-      ScrollTrigger.refresh();
-    }, 450);
-  });
+  lenis && lenis.start();
+  heroIntro();
+  making.init(); buildFavs(); buildJourney(); buildReveals();
+  ScrollTrigger.refresh();
+  if (document.fonts) document.fonts.ready.then(() => ScrollTrigger.refresh());
   addEventListener('load', () => ScrollTrigger.refresh());
 })();

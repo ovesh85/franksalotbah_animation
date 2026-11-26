@@ -30,4 +30,4 @@ SECTIONS
 NOTES
   The scroll film and hero video were generated with AI from your Birria Tacos photo — swap in real kitchen footage any time
   (keep the frame names f_0001.webp … and update data-seq-d / data-seq-m on <body>).
-  All links point to the live franksalotbah.com pages, so the rest of the site keeps working.
+  Page links are placeholders (href="#") — point them to your pages when you build them.
