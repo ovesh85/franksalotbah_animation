@@ -31,3 +31,13 @@ NOTES
   The scroll film and hero video were generated with AI from your Birria Tacos photo — swap in real kitchen footage any time
   (keep the frame names f_0001.webp … and update data-seq-d / data-seq-m on <body>).
   Page links are placeholders (href="#") — point them to your pages when you build them.
+
+
+MENU PAGES (added)
+  products.html           – menu list: category chips, search, sort, 3D-tilt cards, add-to-cart with fly animation, cart drawer
+  product.html?p=<slug>   – product detail: tilt/parallax image, qty, special requests, WhatsApp order, pairings, related dishes
+  assets/js/products.js   – 145 dishes + 23 categories pulled from franksalotbah.com's public product feed (prices BHD, 25% off applied)
+  assets/img/menu/        – product photos (WebP)
+  assets/js/shop.js, assets/css/shop.css
+  Cart is stored in the browser (localStorage); checkout sends the order to WhatsApp +973 3945 2142.
+  To refresh prices/dishes, re-fetch /wp-json/wc/store/v1/products and regenerate products.js.
